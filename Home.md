@@ -1,4 +1,4 @@
-<img width="1081" height="182" alt="image" src="https://github.com/user-attachments/assets/88dc217d-8f01-4b9e-b667-d713a0e231f6" />
+<img width="981" height="182" alt="image" src="https://github.com/user-attachments/assets/88dc217d-8f01-4b9e-b667-d713a0e231f6" />
 
 ## **PRODUCT AND MARKETING PORTFOLIO**
 Owner: Dennis Boline
