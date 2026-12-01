@@ -1,4 +1,4 @@
-<img width="1584" height="672" alt="IMG_8843" src="https://github.com/user-attachments/assets/fdc72cbb-1a31-464f-93c2-84c91a9ce617" />
+<img width="1054" height="472" alt="IMG_8843" src="https://github.com/user-attachments/assets/fdc72cbb-1a31-464f-93c2-84c91a9ce617" />
 
 
 # Product and marketing portfolio
